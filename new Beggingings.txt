@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Beginnings of Faith MBC</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+            background: white;
+            margin: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #2980b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>New Beginnings of Faith Missionary Baptist Church</h1>
+    <p>Helping Lead Others to the Lord</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#times">Service Times</a>
+    <a href="#visit">Plan Your Visit</a>
+    <a href="#watch">Watch</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        We are the Lord's New Testament church, striving to serve Him faithfully and truthfully. 
+        We believe in closed communion and stand firm on the Word of God.
+    </p>
+    <p>
+        Our purpose is to help lead others to the Lord. We are active in outreach, including 
+        helping the homeless and going door to door to share the Gospel. We also send out 
+        preachers to assist other churches when needed.
+    </p>
+    <p>
+        We would love for you to come and worship with us!
+    </p>
+</section>
+
+<section id="times">
+    <h2>Service Times</h2>
+    <p><strong>Sunday Morning Service:</strong> 11:00 AM – 12:00 PM</p>
+    <p><strong>Sunday School:</strong> 1:30 PM – 2:15 PM</p>
+    <p><strong>Sunday Afternoon Service:</strong> 2:30 PM – 4:00 PM</p>
+    <p><strong>Wednesday Service:</strong> 6:30 PM – 8:00 PM</p>
+</section>
+
+<section id="visit">
+    <h2>Plan Your Visit</h2>
+    <p><strong>Address:</strong> 5100 Maple Rd, Vacaville, CA</p>
+    <p>
+        Join us in person or online through Zoom.
+    </p>
+    <p><strong>Zoom Code:</strong> 960 7416 9607</p>
+</section>
+
+<section id="watch">
+    <h2>Watch Our Services</h2>
+    <p>Click below to watch sermons and services on YouTube:</p>
+    <a class="button" href="https://www.youtube.com/@NewBeginningsofFaithMBC" target="_blank">
+        Visit Our YouTube Channel
+    </a>
+</section>
+
+<section id="contact">
+    <h2>Leadership</h2>
+    <p><strong>Pastor Shawn Hendrix</strong></p>
+    <p><strong>Pastor Jason White</strong></p>
+</section>
+
+<footer>
+    <p>&copy; 2026 New Beginnings of Faith MBC</p>
+</footer>
+
+</body>
+</html>
